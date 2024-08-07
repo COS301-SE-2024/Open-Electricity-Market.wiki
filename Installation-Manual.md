@@ -19,7 +19,16 @@ cd Open-Electricity-Market/backend
 - Add required environment files (Paths specified form backend folder)
    - /db.env
    ```
-
+   POSTGRES_PASSWORD="koos@123"
+   OPEN_EM_PASS="koos"
+   ```
+   - /agent/.env
+   ```
+   PASSWORD="koos@1234"
+   ```
+   - /market-platform/.env
+   ```
+   DATABASE_URL=postgres://open_em:koos@$DATABASEHOST/open_em
    ```
 
 
