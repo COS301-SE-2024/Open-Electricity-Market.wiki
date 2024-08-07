@@ -16,6 +16,7 @@ git clone https://github.com/COS301-SE-2024/Open-Electricity-Market.git
 ```
 cd Open-Electricity-Market/backend
 ```
+You now have a running server :)
 - Add required environment files (Paths specified form backend folder)
    - /db.env
    ```
