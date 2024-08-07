@@ -36,7 +36,7 @@ You now have a running server :)
 ```
 docker compose up  
 ```
-
+You now have a running sever :)
 
 
 
