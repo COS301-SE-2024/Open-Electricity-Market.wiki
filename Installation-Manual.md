@@ -30,6 +30,10 @@ cd Open-Electricity-Market/backend
    ```
    DATABASE_URL=postgres://open_em:koos@$DATABASEHOST/open_em
    ```
+- In the backend folder run docker compose
+```
+docker compose up  
+```
 
 
 
