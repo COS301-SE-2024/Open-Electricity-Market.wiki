@@ -1,2 +1,4 @@
 # API Endpoints
-## Login
+## User Information Endpoints
+## Node Information Endpoints
+## Market Information Endpoints
