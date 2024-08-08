@@ -30,6 +30,7 @@ cd Open-Electricity-Market/backend
    ```
    DATABASE_URL=postgres://open_em:koos@$DATABASEHOST/open_em
    GRID_URL=http://$GRIDDOMAIN:8000
+   FRONTEND_URL=http://$GRIDDOMAIN:8000
    ```
 - In the backend folder run docker compose
 ```
