@@ -118,7 +118,7 @@ no body
   "status": "ok"
 }
 ```
-## Node Node Management
+## Node Management
 ### Add node
 #### request
 _requires "session_id" cookie to be set_  
