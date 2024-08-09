@@ -1,9 +1,9 @@
 # API Endpoints
 ## User Management
-### register
+### Register
 #### request
-POST https://market.amplify.org.za/register
-Content-Type: application/json
+POST https://market.amplify.org.za/register  
+Content-Type: application/json  
 ```json
 {
   "email": "<your@email.address>",
@@ -23,10 +23,10 @@ Content-Type: application/json
 }
 ```
 & "session_id" cookie
-### login
+### Login
 #### request
-POST https://market.amplify.org.za/login
-Content-Type: application/json
+POST https://market.amplify.org.za/login  
+Content-Type: application/json  
 ```json
 {
   "email": "<your@email.address>",
@@ -44,11 +44,33 @@ Content-Type: application/json
 }
 ```
 & "session_id" cookie
-### add_funds
+### User details
 #### request
-_requires "session_id" cookie to be set_
-POST https://market.amplify.org.za/add_funds
-Content-Type: application/json
+_requires "session_id" cookie_  
+POST https://market.amplify.org.za/user_details  
+Content-Type: application/json  
+```json
+{}
+```
+or no body
+#### response
+```json
+{
+  "data": {
+    "credit": 900.0,
+    "email": "<your@email.address>",
+    "first_name": "<your first name>",
+    "last_name": "<your last name>"
+  },
+  "message": "User details successfully retrieved",
+  "status": "ok"
+}
+```
+### Add funds
+#### request
+_requires "session_id" cookie to be set_  
+POST https://market.amplify.org.za/add_funds  
+Content-Type: application/json  
 ```json
 {
   "funds": 1000.0
@@ -61,11 +83,11 @@ Content-Type: application/json
   "message": "Funds added"
 }
 ```
-### remove_funds
+### Withdraw funds
 #### request
-_requires "session_id" cookie to be set_
-POST https://market.amplify.org.za/remove_funds
-Content-Type: application/json
+_requires "session_id" cookie to be set_  
+POST https://market.amplify.org.za/remove_funds  
+Content-Type: application/json  
 ```json
 {
   "funds": 100.0
@@ -78,12 +100,28 @@ Content-Type: application/json
   "message": "Funds removed"
 }
 ```
-## Node Node Management
-### add_node
+### Remove account
 #### request
-_requires "session_id" cookie to be set_
-POST https://market.amplify.org.za/add_node
-Content-Type: application/json
+_requires "session_id" cookie_  
+POST https://market.amplify.org.za/remove_account  
+Content-Type: application/json  
+```json
+{}
+```
+or no body
+#### response
+```json
+{
+  "message": "Account successfully deleted",
+  "status": "ok"
+}
+```
+## Node Node Management
+### Add node
+#### request
+_requires "session_id" cookie to be set_  
+POST https://market.amplify.org.za/add_node  
+Content-Type: application/json  
 ```json
 {
   "name": "Business",
@@ -98,11 +136,11 @@ Content-Type: application/json
   "status": "ok"
 }
 ```
-### get_nodes
+### Get nodes
 #### request
-_requires "session_id" cookie to be set_
-POST https://market.amplify.org.za/get_nodes
-Content-Type: application/json
+_requires "session_id" cookie to be set_  
+POST https://market.amplify.org.za/get_nodes  
+Content-Type: application/json  
 ```json
 {
   "limit": 10
@@ -129,4 +167,49 @@ Content-Type: application/json
   "status": "ok"
 }
 ```
+### Node details
+#### request
+_requires "session_id" cookie_  
+POST https://market.amplify.org.za/node_details  
+Content-Type: application/json  
+```json
+{
+  "node_id": "a5bc1637-4cdd-431c-a350-d702714397a6" 
+}
+```
+### response
+```json
+{
+  "data": {
+    "location_x": 100.0,
+    "location_y": 100.0,
+    "name": "Business",
+    "node_id": "a5bc1637-4cdd-431c-a350-d702714397a6",
+    "units_to_consume": 0.0,
+    "units_to_produce": 0.0
+  },
+  "message": "Node details retrieved succesfully",
+  "status": "ok"
+}
+```
 ## Market Interaction
+### Price view
+#### request
+_**does not** require "session_id" cookie_  
+POST https://market.amplify.org.za/price_view  
+Content-Type: application/json  
+```json
+{}
+```
+or no body
+#### response
+```json
+{
+  "data": {
+    "price": 96.0,
+    "timestamp": "2024-08-07 07:05:51.663197 UTC"
+  },
+  "message": "Successfully retrieved price",
+  "status": "ok"
+}
+```
