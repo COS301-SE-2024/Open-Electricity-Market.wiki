@@ -23,7 +23,7 @@ cd Open-Electricity-Market/backend
    ```
    - /agent/.env
    ```
-   PASSWORD="<password for agents>"
+   PASSWORD=<password for agents>
    ```
    - /market-platform/.env
    ```
