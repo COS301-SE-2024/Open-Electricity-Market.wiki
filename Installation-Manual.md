@@ -27,7 +27,7 @@ cd Open-Electricity-Market/backend
    ```
    - /market-platform/.env
    ```
-   DATABASE_URL=postgres://open_em:<password for open_em>db/open_em
+   DATABASE_URL=postgres://open_em:<password for open_em>@db/open_em
    GRID_URL=http://simulation:8000
    FRONTEND_URL=<URL of the frontend>
    ```
