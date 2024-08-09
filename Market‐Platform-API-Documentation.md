@@ -152,15 +152,15 @@ Content-Type: application/json
   "data": [
     {
       "name": "Home 1",
-      "node_id": "<node's unique ID>"
+      "node_id": "<Node's unique ID>"
     },
     {
       "name": "Solar Home",
-      "node_id": "<node's unique ID>"
+      "node_id": "<Node's unique ID>"
     },
     {
       "name": "Business",
-      "node_id": "<node's unique ID>"
+      "node_id": "<Node's unique ID>"
     },
   ],
   "message": "List of nodes successfully retrieved",
@@ -169,22 +169,22 @@ Content-Type: application/json
 ```
 ### Node details
 #### request
-_requires "session_id" cookie_  
+_requires "session_id" cookie to be set_  
 POST https://market.amplify.org.za/node_details  
 Content-Type: application/json  
 ```json
 {
-  "node_id": "a5bc1637-4cdd-431c-a350-d702714397a6" 
+  "node_id": "<Node's unique ID>" 
 }
 ```
 ### response
 ```json
 {
   "data": {
-    "location_x": 100.0,
-    "location_y": 100.0,
+    "location_x": 28.0,
+    "location_y": -26.5,
     "name": "Business",
-    "node_id": "a5bc1637-4cdd-431c-a350-d702714397a6",
+    "node_id": "<Node's unique ID>",
     "units_to_consume": 0.0,
     "units_to_produce": 0.0
   },
@@ -192,16 +192,34 @@ Content-Type: application/json
   "status": "ok"
 }
 ```
+### remove_node
+#### request
+_requires "session_id" cookie to be set_  
+POST https://market.amplify.org.za/remove_node  
+Content-Type: application/json  
+```json
+{
+  "node_id": "<Node's unique ID>"
+}
+```
+#### response
+```json
+{
+  "message": "Node successfully removed",
+  "status": "ok"
+}
+```
 ## Market Interaction
 ### Price view
 #### request
-_**does not** require "session_id" cookie_  
+_**does not** require "session_id" cookie to be set_  
 POST https://market.amplify.org.za/price_view  
 Content-Type: application/json  
 ```json
 {}
 ```
-or no body
+or  
+no body
 #### response
 ```json
 {
@@ -210,6 +228,100 @@ or no body
     "timestamp": "2024-08-07 07:05:51.663197 UTC"
   },
   "message": "Successfully retrieved price",
+  "status": "ok"
+}
+```
+### Buy order
+#### request
+_requires "session_id" cookie to be set_  
+POST https://market.amplify.org.za/buy_order  
+Content-Type: application/json  
+```json
+{
+  "node_id": "<Node's unique ID>",
+  "min_price": 90.0,
+  "max_price": 100.0,
+  "units": 10.0
+}
+```
+#### response
+```json
+{
+  "message": "Buy order created successfully.",
+  "status": "ok"
+}
+```
+### Sell order
+#### request
+_requires "session_id" cookie to be set_
+POST https://market.amplify.org.za/sell_order
+Content-Type: application/json
+```json
+{
+  "node_id": "<Node's unique ID>",
+  "min_price": 90.0,
+  "max_price": 100.0,
+  "units": 10.0
+}
+```
+#### response
+```json
+{
+  "message": "Sell order created successfully",
+  "status": "ok"
+}
+```
+### List open buy orders
+#### request
+_requires "session_id" cookie to be set_  
+POST https://market.amplify.org.za/list_open_buys  
+Content-Type: application/json  
+```json
+{}
+```
+or  
+no body
+#### response
+```json
+{
+  "data": [
+    {
+      "filled_units": 0.0,
+      "order_id": <unique Buy order ID>,
+      "max_price": 100.0,
+      "min_price": 90.0,
+      "last_transacted_price": 90.0
+      "sought_units": 10.0,
+    }
+  ],
+  "message": "Successfully retrieved open buy orders",
+  "status": "ok"
+}
+```
+### List open sell orders
+#### request
+_requires "session_id" cookie to be set_  
+POST https://market.amplify.org.za/list_open_sells  
+Content-Type: application/json  
+```json
+{}
+```
+or  
+no body
+#### response
+```json
+{
+  "data": [
+    {
+      "claimed_units": 0.0,
+      "offered_units": 10.0,
+      "order_id": <unique Sell order ID>,
+      "max_price": 100.0,
+      "min_price": 90.0,
+      "last_transacted_price": 90.0
+    }
+  ],
+  "message": "Successfully retrieved open sell orders",
   "status": "ok"
 }
 ```
