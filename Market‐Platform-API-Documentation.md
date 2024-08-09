@@ -46,13 +46,14 @@ Content-Type: application/json
 & "session_id" cookie
 ### User details
 #### request
-_requires "session_id" cookie_  
+_requires "session_id" cookie to be set_  
 POST https://market.amplify.org.za/user_details  
 Content-Type: application/json  
 ```json
 {}
 ```
-or no body
+or  
+no body
 #### response
 ```json
 {
@@ -102,13 +103,14 @@ Content-Type: application/json
 ```
 ### Remove account
 #### request
-_requires "session_id" cookie_  
+_requires "session_id" cookie to be set_  
 POST https://market.amplify.org.za/remove_account  
 Content-Type: application/json  
 ```json
 {}
 ```
-or no body
+or  
+no body
 #### response
 ```json
 {
@@ -192,6 +194,42 @@ Content-Type: application/json
   "status": "ok"
 }
 ```
+### Update produced units
+#### request
+_requires "session_id" cookie to be set_  
+POST https://market.amplify.org.za/update_produced_units  
+Content-Type: application/json
+```json
+{
+  "units": 10.0,
+  "node_id": "<Node's unique ID>"
+}
+```
+#### response
+```json
+{
+  "message": "Units updated",
+  "status": "ok"
+}
+```
+### Update consumed units
+#### request
+_requires "session_id" cookie to be set_  
+POST https://market.amplify.org.za/update_consumed_units  
+Content-Type: application/json  
+```json
+{
+  "units": 10.0,
+  "node_id": "<Node's unique ID>"
+}
+```
+#### response
+```json
+{
+  "message": "Units updated",
+  "status": "ok"
+}
+```
 ### remove_node
 #### request
 _requires "session_id" cookie to be set_  
@@ -231,6 +269,45 @@ no body
   "status": "ok"
 }
 ```
+### Price history
+#### request
+_**does not** require "session_id" cookie to be set_  
+POST https://market.amplify.org.za/price_history  
+Content-Type: application/json  
+```json
+{
+  "hours": 24
+}
+```
+#### response
+```json
+{
+  "data": [
+    {
+      "price": 97.0,
+      "timestamp": "2024-08-07 07:05:47.446761 UTC"
+    },
+    {
+      "price": 97.0,
+      "timestamp": "2024-08-07 07:05:47.460088 UTC"
+    },
+    {
+      "price": 96.0,
+      "timestamp": "2024-08-07 07:05:48.592262 UTC"
+    },
+    {
+      "price": 96.0,
+      "timestamp": "2024-08-07 07:05:50.690417 UTC"
+    },
+    {
+      "price": 96.0,
+      "timestamp": "2024-08-07 07:05:51.663197 UTC"
+    }
+  ],
+  "message": "Successfully retrieved price",
+  "status": "ok"
+}
+```
 ### Buy order
 #### request
 _requires "session_id" cookie to be set_  
@@ -253,8 +330,8 @@ Content-Type: application/json
 ```
 ### Sell order
 #### request
-_requires "session_id" cookie to be set_
-POST https://market.amplify.org.za/sell_order
+_requires "session_id" cookie to be set_  
+POST https://market.amplify.org.za/sell_order  
 Content-Type: application/json
 ```json
 {
@@ -287,7 +364,7 @@ no body
   "data": [
     {
       "filled_units": 0.0,
-      "order_id": <unique Buy order ID>,
+      "order_id": 0,
       "max_price": 100.0,
       "min_price": 90.0,
       "last_transacted_price": 90.0
@@ -315,13 +392,55 @@ no body
     {
       "claimed_units": 0.0,
       "offered_units": 10.0,
-      "order_id": <unique Sell order ID>,
+      "order_id": 0,
       "max_price": 100.0,
       "min_price": 90.0,
       "last_transacted_price": 90.0
     }
   ],
   "message": "Successfully retrieved open sell orders",
+  "status": "ok"
+}
+```
+### Estimate sell fee
+#### request
+_**does not** require "session_id" cookie to be set_  
+POST https://market.amplify.org.za/estimate_sell_fee  
+Content-Type: application/json
+```json
+{
+  "units": 20.0,
+  "price": 100.0
+}
+```
+#### response
+```json
+{
+  "data": {
+    "fee": 1.064161995
+  },
+  "message": "Sell fee estimation",
+  "status": "ok"
+}
+```
+### Estimate buy fee
+#### request
+_**does not** require "session_id" cookie to be set_  
+POST https://market.amplify.org.za/estimate_buy_fee  
+Content-Type: application/json
+```json
+{
+  "units": 20.0,
+  "price": 100.0
+}
+```
+#### response
+```json
+{
+  "data": {
+    "fee": 1.064161995
+  },
+  "message": "Buy fee estimation",
   "status": "ok"
 }
 ```
