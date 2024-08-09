@@ -6,7 +6,6 @@
 ### Other
 - Stable Internet connection
 ## Installation Steps
-### Back-end
 - Clone repository
 ```
 git clone https://github.com/COS301-SE-2024/Open-Electricity-Market.git
@@ -31,7 +30,7 @@ cd Open-Electricity-Market/backend
    GRID_URL=http://simulation:8000
    FRONTEND_URL=<URL of the frontend>
    ```
-- In the backend folder run docker compose
+- In the root of the project run docker compose
 ```
 docker compose up  
 ```
