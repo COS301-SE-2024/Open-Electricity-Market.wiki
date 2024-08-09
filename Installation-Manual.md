@@ -1,5 +1,4 @@
 # Installation manual
-
 ## Requirements
 ### Required software
 - Git [Official Instructions here](https://git-scm.com/downloads)
@@ -19,26 +18,21 @@ cd Open-Electricity-Market/backend
 - Add required environment files (Paths specified form backend folder)
    - /db.env
    ```
-   POSTGRES_PASSWORD="koos@123"
-   OPEN_EM_PASS="koos"
+   POSTGRES_PASSWORD=<password for postgres>
+   OPEN_EM_PASS=<password for open_em>
    ```
    - /agent/.env
    ```
-   PASSWORD="koos@1234"
+   PASSWORD="<password for agents>"
    ```
    - /market-platform/.env
    ```
-   DATABASE_URL=postgres://open_em:koos@$DATABASEHOST/open_em
-   GRID_URL=http://$GRIDDOMAIN:8000
-   FRONTEND_URL=http://$GRIDDOMAIN:8000
+   DATABASE_URL=postgres://open_em:<password for open_em>db/open_em
+   GRID_URL=http://simulation:8000
+   FRONTEND_URL=<URL of the frontend>
    ```
 - In the backend folder run docker compose
 ```
 docker compose up  
 ```
 You now have a running sever :)
-
-
-
-
-
