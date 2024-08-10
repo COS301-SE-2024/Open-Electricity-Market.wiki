@@ -7,11 +7,11 @@
 - Stable Internet connection
 ## Installation Steps
 - Clone repository
-```
+```bash
 git clone https://github.com/COS301-SE-2024/Open-Electricity-Market.git
 ```
 - Enter backend folder
-```
+```bash
 cd Open-Electricity-Market/backend
 ```
 - Add required environment files (Paths specified form backend folder)
