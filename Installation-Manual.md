@@ -30,8 +30,12 @@ cd Open-Electricity-Market/backend
    GRID_URL=http://simulation:8000
    FRONTEND_URL=<URL of the frontend>
    ```
-- In the root of the project run docker compose
+- Create the caddy_data volume
+```bash
+docker volume create caddy_data
 ```
+- In the root of the project run docker compose
+```bash
 docker compose up  
 ```
 You now have a running sever :)
