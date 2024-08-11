@@ -174,9 +174,9 @@ POST https://grid.amplify.org.za/set_consumer
 Content-Type: application/json  
 ```json
 {
-  "circuit": /*<circuit id for circuit on which consumer is>*/,
-  "consumer": /*<consumer id of consumer>*/,
-  "power": /*<what value to set consumer to>*/
+  "circuit": <circuit id for circuit on which consumer is>,
+  "consumer": <consumer id of consumer>,
+  "power": <what value to set consumer to>
 }
 ```
 #### response
@@ -192,9 +192,9 @@ POST https://grid.amplify.org.za/set_generator
 Content-Type: application/json  
 ```json
 {
-  "circuit": /*<circuit id for circuit on which generator is>*/,
-  "generator": /*<generator id of generator>*/,
-  "power": /*<what value to set generator to>*/
+  "circuit": <circuit id for circuit on which generator is>,
+  "generator": <generator id of generator>,
+  "power": <what value to set generator to>
 }
 ```
 #### response
@@ -204,6 +204,54 @@ Content-Type: application/json
     "status": "ok"
 }
 ```
+### Add new generator
+#### request
+POST https://grid.amplify.org.za/add_generator 
+Content-Type: application/json  
+```json
+{
+    "latitude" : 0.0,
+    "longitude" : 0.0
+}
+```
+#### response
+```json
+{
+    "circuit": 0,
+    "generator": 0
+}
+```
+### Add new consumer
+#### request
+POST https://grid.amplify.org.za/add_generator 
+Content-Type: application/json  
+```json
+{
+    "latitude" : 0.0,
+    "longitude" : 0.0
+}
+```
+#### response
+```json
+{
+    "circuit": 0,
+    "consumer": 0
+}
+```
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
