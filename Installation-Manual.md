@@ -27,7 +27,7 @@ cd Open-Electricity-Market/backend
    OPEN_EM_PASS=<password for open_em>
    ```
    2. /agent/.env
-   ```
+   ```env
    PASSWORD=<password for agents>
    ```
    3. /market-platform/.env
