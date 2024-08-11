@@ -12,40 +12,53 @@
     - If it is not or if you are not using your default **WSL** distro it may be necessary to enable **WSL Integration** manually. This can be done in 
 **Docker Desktop** by going to **Settings > Resources > WSL Integration** [Further information here](https://docs.docker.com/desktop/wsl/#enabling-docker-support-in-wsl-2-distros)
 ## Installation Steps
-- Clone repository
+1. Clone repository
 ```bash
 git clone https://github.com/COS301-SE-2024/Open-Electricity-Market.git
 ```
-- Enter backend directory
+2. Enter backend directory
 ```bash
 cd Open-Electricity-Market/backend
 ```
-- Add required environment files (Paths specified form backend folder)
-   - /db.env
+3. Add required environment files (Paths specified form backend folder)
+   1. /db.env
    ```
    POSTGRES_PASSWORD=<password for postgres>
    OPEN_EM_PASS=<password for open_em>
    ```
-   - /agent/.env
+   2. /agent/.env
    ```
    PASSWORD=<password for agents>
    ```
-   - /market-platform/.env
+   3. /market-platform/.env
    ```
    DATABASE_URL=postgres://open_em:<password for open_em>@db/open_em
    GRID_URL=http://simulation:8000
-   FRONTEND_URL=<URL of the frontend>
+   FRONTEND_URL=https://site.localhost
    ```
-- Enter the Frontend directory
+4. Return to the root directory of the project
 ```bash
-cd .. && cd Frontend
+cd ..
 ```
-- Create the caddy_data volume
+5. Replace the contents of Frontend/src/lib/config.js with the following
+```js
+// config.js
+export const API_URL_GRID = "https://grid.site.localhost";
+export const API_URL_MARKET = "https://market.site.localhost";
+export const COOKIE_DOMAIN = "site.localhost";
+```
+  - An example command for editing config.js follows
+  ```bash
+  nano Frontend/srs/lib/config.js
+  ```
+  - If you left the root directory of the project to edit config.js, return to the root directory of the project
+6. Create the caddy_data volume
 ```bash
 docker volume create caddy_data
 ```
-- In the root of the project run docker compose
+7. In the root of the project run docker compose
 ```bash
 docker compose up  
 ```
 You now have a running sever :)
+The website can be accessed using https://site.localhost and requests can be sent to the APIs at https://market.site.localhost and https://grid.site.localhost
