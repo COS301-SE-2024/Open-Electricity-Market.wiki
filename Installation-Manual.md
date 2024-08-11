@@ -1,9 +1,9 @@
 # Installation manual
 ## Requirements
 ### Required software
-- Git [Official Instructions here](https://git-scm.com/downloads)
-- Docker [Official Instructions here](https://docs.docker.com/get-docker/)
-  - Docker Desktop on Windows requires *WSL* by default. [Official Instructions here](https://learn.microsoft.com/en-us/windows/wsl/install)
+- **Git** [Official Instructions here](https://git-scm.com/downloads)
+- **Docker** [Official Instructions here](https://docs.docker.com/get-docker/)
+  - Docker Desktop on Windows requires **WSL** by default. [Official Instructions here](https://learn.microsoft.com/en-us/windows/wsl/install)
 ### Other
 - Stable Internet connection
 ## Installation Steps
