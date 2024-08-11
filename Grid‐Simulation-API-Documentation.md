@@ -29,3 +29,182 @@ Content-Type: application/json
     "user_count": 0.0
 }
 ```
+### Get Grid Informataion
+#### request
+POST https://grid.amplify.org.za/info
+Content-Type: application/json  
+```json
+{}
+```
+#### response
+```json
+{
+    "circuits": [
+        {
+            "id": 0,
+            "loads": [
+                {
+                    "load_type": {
+                        "Consumer": {
+                            "id": 0,
+                            "resistance": 0.0,
+                            "voltage": {
+                                "voltage": [
+                                    0.0,
+                                    0.0,
+                                    0.0
+                                ],
+                                "oscilloscope_detail": {
+                                    "frequency": 0.0,
+                                    "amplitude": 0.0,
+                                    "phase": 0.0
+                                }
+                            },
+                            "location": {
+                                "latitude": 0.0,
+                                "longitude": 0.0
+                            }
+                        }
+                    },
+                    "id": 0
+                },
+                {
+                    "load_type": {
+                        "TransmissionLine": {
+                            "id": 0,
+                            "resistance": 0.0,
+                            "voltage": {
+                                "voltage": [
+                                    0.0,
+                                    0.0,
+                                    0.0
+                                ],
+                                "oscilloscope_detail": {
+                                    "frequency": 0.0,
+                                    "amplitude": 0.0,
+                                    "phase": 0.0
+                                }
+                            },
+                            "length": 0.0,
+                            "inductance_per_meter": 0.0,
+                            "location": {
+                                "latitude": 0.0,
+                                "longitude" :0.0
+                            }
+                        }
+                    },
+                    "id": 1
+                },
+                {
+                    "load_type": {
+                        "TransmissionLine": {
+                            "id": 0,
+                            "resistance": 0.0,
+                            "voltage": {
+                                "voltage": [
+                                    0.0,
+                                    0.0,
+                                    0.0
+                                ],
+                                "oscilloscope_detail": {
+                                    "frequency": 0.0,
+                                    "amplitude": 0.0,
+                                    "phase": 0.0
+                                }
+                            },
+                            "length": 0.0,
+                            "inductance_per_meter": 0.0,
+                            "location": {
+                                "latitude": 0.0,
+                                "longitude": 0.0
+                            }
+                        }
+                    },
+                    "id": 2
+                },
+            ],
+            "connections": [
+                {
+                    "Parallel": [
+                        0,
+                        1
+                    ]
+                },
+                {
+                    "Series": [
+                        0,
+                        2
+                    ]
+                },
+             ],
+            "generators": [
+                {
+                    "id": 0,
+                    "voltage": {
+                        "voltage": [
+                            0.0,
+                            0.0,
+                            0.0
+                        ],
+                        "oscilloscope_detail": {
+                            "frequency": 0.0,
+                            "amplitude": 0.0,
+                            "phase": 0.0
+                        }
+                    },
+                    "max_voltage": 0.0,
+                    "frequency": 0.0,
+                    "transmission_line": 0,
+                    "location": {
+                        "latitude": 0.0,
+                        "longitude": 0.0
+                    }
+                },
+            ],
+            "transformers": []
+        }
+    ],
+    "frequency": 50.0,
+    "started": true
+}
+```
+### Set consumer use
+#### request
+POST https://grid.amplify.org.za/set_consumer  
+Content-Type: application/json  
+```json
+{
+  "circuit": <circuit id for circuit on which consumer is>,
+  "consumer": <consumer id of consumer>,
+  "power": <what value to set consumer to>
+}
+```
+#### response
+```json
+{
+    "message": "succesfully set",
+    "status": "ok"
+}
+```
+### Set generator generation
+#### request
+POST https://grid.amplify.org.za/set_consumer  
+Content-Type: application/json  
+```json
+{
+  "circuit": <circuit id for circuit on which generator is>,
+  "generator": <generator id of consumer>,
+  "power": <what value to set consumer to>
+}
+```
+#### response
+```json
+{
+    "message": "succesfully set",
+    "status": "ok"
+}
+```
+
+
+
+
