@@ -22,7 +22,7 @@ cd Open-Electricity-Market/backend
 ```
 3. Add required environment files (Paths specified form backend folder)
    1. /db.env
-   ```
+   ```env
    POSTGRES_PASSWORD=<password for postgres>
    OPEN_EM_PASS=<password for open_em>
    ```
@@ -31,7 +31,7 @@ cd Open-Electricity-Market/backend
    PASSWORD=<password for agents>
    ```
    3. /market-platform/.env
-   ```
+   ```env
    DATABASE_URL=postgres://open_em:<password for open_em>@db/open_em
    GRID_URL=http://simulation:8000
    FRONTEND_URL=https://site.localhost
