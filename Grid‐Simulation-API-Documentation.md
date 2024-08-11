@@ -176,7 +176,7 @@ Content-Type: application/json
 {
   "circuit": <circuit id for circuit on which consumer is>,
   "consumer": <consumer id of consumer>,
-  "power": <what value to set consumer to>
+  "power": <watt value to set consumer to>
 }
 ```
 #### response
@@ -194,7 +194,7 @@ Content-Type: application/json
 {
   "circuit": <circuit id for circuit on which generator is>,
   "generator": <generator id of generator>,
-  "power": <what value to set generator to>
+  "power": <watt value to set generator to>
 }
 ```
 #### response
