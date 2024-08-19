@@ -444,3 +444,73 @@ Content-Type: application/json
   "status": "ok"
 }
 ```
+### List all open buy orders
+#### request
+_**does not** require "session_id" cookie to be set_  
+POST https://market.amplify.org.za/all_open_buy 
+Content-Type: application/json
+```json
+{
+  "limit": 10
+}
+```
+#### response
+```json
+{
+  "data": [
+    {
+      "filled_units": 0.8414709848078965,
+      "last_transacted_price": 0.0,
+      "max_price": 66.86898966841919,
+      "min_price": 46.86898966841919,
+      "order_id": 90,
+      "sought_units": 3.9202105880789273
+    },
+    {
+      "filled_units": 2.082865070696272,
+      "last_transacted_price": 0.0,
+      "max_price": 80.45613742212251,
+      "min_price": 60.45613742212251,
+      "order_id": 92,
+      "sought_units": 3.0054034213002514
+    }
+  ],
+  "message": "Successfully retrieved open buy orders",
+  "status": "ok"
+}
+```
+### List all open sell orders
+#### request
+_**does not** require "session_id" cookie to be set_  
+POST https://market.amplify.org.za/all_open_sell 
+Content-Type: application/json
+```json
+{
+  "limit": 10
+}
+```
+#### response
+```json
+{
+  "data": [
+    {
+      "claimed_units": 0.0,
+      "last_transacted_price": 0.0,
+      "max_price": 159.10397580199603,
+      "min_price": 139.10397580199603,
+      "offered_units": 0.8414709848078965,
+      "order_id": 172
+    },
+    {
+      "claimed_units": 0.17931779783770913,
+      "last_transacted_price": 0.0,
+      "max_price": 154.75911437919706,
+      "min_price": 134.75911437919706,
+      "offered_units": 0.8414709848078965,
+      "order_id": 173
+    }
+  ],
+  "message": "Successfully retrieved open sell orders",
+  "status": "ok"
+}
+```
