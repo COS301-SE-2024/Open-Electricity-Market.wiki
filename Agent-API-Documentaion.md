@@ -55,7 +55,6 @@ Content-Type: application/json
     "status": "ok"
 }
 ```
-```
 ### Add Appliances
 #### request
 POST https://agent.amplify.org.za/add_agent
