@@ -84,3 +84,83 @@ Content-Type: application/json
     "status": "ok"
 }
 ```
+### Get Availible Generators
+#### request
+POST https://agent.amplify.org.za/availible_generators
+Content-Type: application/json  
+```json
+{}
+```
+#### response
+```json
+{
+    "generators": [
+        {
+            "SolarPanel": "Home"
+        },
+        {
+            "SolarPanel": "Industrial"
+        },
+        {
+            "WindTurbine": "Small"
+        },
+        {
+            "WindTurbine": "Medium"
+        },
+        {
+            "WindTurbine": "Large"
+        },
+        {
+            "NuclearReactor": "PWR"
+        },
+        {
+            "NuclearReactor": "BWR"
+        },
+        {
+            "NuclearReactor": "AGR"
+        },
+        {
+            "NuclearReactor": "FNR"
+        },
+        {
+            "NuclearReactor": "PHWR"
+        },
+        {
+            "NuclearReactor": "HTGR"
+        },
+        {
+            "NuclearReactor": "LWGR"
+        },
+        {
+            "DieselGenerator": "Home"
+        },
+        {
+            "DieselGenerator": "Industrial"
+        },
+        {
+            "PetrolGenerator": "Home"
+        },
+        {
+            "PetrolGenerator": "Industrial"
+        },
+        {
+            "CoalGenerator": "Small"
+        },
+        {
+            "CoalGenerator": "Medium"
+        },
+        {
+            "CoalGenerator": "Large"
+        },
+        {
+            "HydraulicTurbine": "Small"
+        },
+        {
+            "HydraulicTurbine": "Medium"
+        },
+        {
+            "HydraulicTurbine": "Large"
+        }
+    ]
+}
+```
