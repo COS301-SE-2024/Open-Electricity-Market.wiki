@@ -164,3 +164,34 @@ Content-Type: application/json
     ]
 }
 ```
+### Add generators
+#### request
+POST https://agent.amplify.org.za/add_generators
+Content-Type: application/json  
+```json
+{
+    "email": "koos@example.com",
+    "node_id": "",
+    "generators": [
+        {
+            "generator_type": {
+                "NuclearReactor": "BWR"
+            },
+            "on_periods": [
+                {
+                    "start": 15.0,
+                    "end": 800.0
+                }
+            ]
+        }
+    ]
+}
+```
+#### response
+```json
+{
+    "data": {},
+    "message": "Succesfully added generators",
+    "status": "ok"
+}
+```
