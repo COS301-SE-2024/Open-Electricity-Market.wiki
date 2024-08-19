@@ -74,6 +74,6 @@ docker compose cp amplify-caddy-1:/data/caddy/pki/authorities/local/root.crt ~ &
 127.0.0.1 market.site.localhost
 127.0.0.1 grid.site.localhost
 ```
-You now have a running sever :)
+You now have a running sever :)  
 The website can be accessed using https://site.localhost and requests can be sent to the APIs at https://market.site.localhost and https://grid.site.localhost  
 A user manual for the site can be found [here](https://drive.google.com/file/d/1cwd0825UdNOTkrD7H-Fb6b-BBc5QnTlH/view?usp=sharing)
