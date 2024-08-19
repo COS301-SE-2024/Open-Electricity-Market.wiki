@@ -66,7 +66,7 @@ cd ~
 ```
 9. Copy the generated Caddy root certificate and Update certificate authorities
 ```bash
-docker compose cp amplify-caddy-1:/data/caddy/pki/authorities/local/root.crt ~ && sudo update-ca-certificates
+docker cp amplify-caddy-1:/data/caddy/pki/authorities/local/root.crt ~ && sudo update-ca-certificates
 ```
 10. Add the following entries to the hosts file (typically found at /etc/hosts on Linux based systems)
 ```
