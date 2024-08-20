@@ -60,9 +60,14 @@ docker volume create caddy_data
 ```bash
 docker compose up  
 ```
-9. Copy the generated Caddy root certificate and Update certificate authorities (More information can be found [here](https://caddyserver.com/docs/running#local-https-with-docker))
+9. Copy the generated Caddy root certificate and Update certificate authorities (More information can be found [here](https://caddyserver.com/docs/running#local-https-with-docker))  
+- The following command is for Linux Installations
 ```bash
 docker cp amplify-caddy-1:/data/caddy/pki/authorities/local/root.crt /usr/local/share/ca-certificates/root.crt && sudo update-ca-certificates
+```
+- On Windows Installations, the following command must be entered in a Command Prompt that is being run as an Administrator
+```bash
+docker cp amplify-caddy-1:/data/caddy/pki/authorities/local/root.crt %TEMP%/root.crt && certutil -addstore -f "ROOT" %TEMP%/root.crt
 ```
 10. Add the following entries to the hosts file (typically found at /etc/hosts on Linux based systems)
 ```
@@ -70,6 +75,8 @@ docker cp amplify-caddy-1:/data/caddy/pki/authorities/local/root.crt /usr/local/
 127.0.0.1 market.site.localhost
 127.0.0.1 grid.site.localhost
 ```
+- On Windows it is recommended to use the PowerToys Hosts File Editor, more information can be found [here](https://learn.microsoft.com/en-us/windows/powertoys/#hosts-file-editor)  
+
 You now have a running sever :)  
 The website can be accessed using https://site.localhost and requests can be sent to the APIs at https://market.site.localhost and https://grid.site.localhost  
 A user manual for the site can be found [here](https://drive.google.com/file/d/1cwd0825UdNOTkrD7H-Fb6b-BBc5QnTlH/view?usp=sharing)
