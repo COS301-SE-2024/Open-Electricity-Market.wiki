@@ -196,3 +196,21 @@ Content-Type: application/json
     "status": "ok"
 }
 ```
+### Set Session Id
+#### request
+POST https://agent.amplify.org.za/set_session
+Content-Type: application/json  
+```json
+{
+    "email" : "koos@example.com",
+    "session_id" : ""
+}
+```
+#### response
+```json
+{
+    "data": {},
+    "message": "Succesfully set session id",
+    "status": "ok"
+}
+```
