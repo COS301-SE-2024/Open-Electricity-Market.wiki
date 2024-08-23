@@ -45,7 +45,7 @@ Content-Type: application/json
 {
     "email" : "koos@example.com",
     "password" : "some_pass@123"
-    "session_id" : ""
+    "token" : ""
 }
 ```
 #### response
@@ -203,7 +203,7 @@ Content-Type: application/json
 ```json
 {
     "email" : "koos@example.com",
-    "session_id" : ""
+    "token" : ""
 }
 ```
 #### response
