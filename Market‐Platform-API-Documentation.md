@@ -16,7 +16,7 @@ Content-Type: application/json
 ```json
 {
   "data": {
-    "session_id": "<your session_id>"
+    "token": "<your JWT>"
   },
   "status": "ok",
   "message": "New user added"
@@ -37,7 +37,7 @@ Content-Type: application/json
 ```json
 {
   "data": {
-    "session_id": "<your session_id>"
+    "token": "<your JWT>"
   },
   "status": "ok",
   "message": "User logged in"
