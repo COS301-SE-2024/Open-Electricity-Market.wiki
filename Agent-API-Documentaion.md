@@ -58,7 +58,7 @@ Content-Type: application/json
 ```
 ### Add Appliances
 #### request
-POST https://agent.amplify.org.za/add_agent
+POST https://agent.amplify.org.za/add_appliance
 Content-Type: application/json  
 ```json
 {
