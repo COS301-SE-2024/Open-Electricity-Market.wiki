@@ -214,7 +214,7 @@ Content-Type: application/json
     "status": "ok"
 }
 ```
-### Set Session Id
+### Get curves
 #### request
 POST https://agent.amplify.org.za/get_curve
 Content-Type: application/json  
@@ -235,5 +235,24 @@ Content-Type: application/json
     "status": "ok"
 }
 }
+```
+### Get consumed vs produced
+#### request
+POST https://agent.amplify.org.za/get_consumed_produced
+Content-Type: application/json  
+```json
+{
+    "node_id" : "dc91dd36-9d39-4eec-8929-a7508d0a4275"
+}
+```
+#### response
+```json
+{
+    "data": {
+        "consumed": 0.0,
+        "produced": 0.0
+    },
+    "message": "Here is the detail",
+    "status": "ok"
 }
 ```
