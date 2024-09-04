@@ -271,13 +271,13 @@ no body
 ```
 ### Price history
 #### Description
-The values of time frame can be one of:
-"Day1"   - The price history over the past day separated into 5 minute buckets
-"Week1"  - The price history over the past week separated into 1 hour buckets
-"Month1" - The price history over the past month separated into 1 day buckets
-"Month3" - The price history over the past three months separated into 1 day buckets
-"Month6" - The price history over the past six months separated into 1 day buckets
-"Year1"  - The price history over the past year separated into 1 day buckets
+The values of time_frame can be one of:
+- "Day1"   - The price history over the past day separated into 5 minute buckets
+- "Week1"  - The price history over the past week separated into 1 hour buckets
+- "Month1" - The price history over the past month separated into 1 day buckets
+- "Month3" - The price history over the past 3 months separated into 1 day buckets
+- "Month6" - The price history over the past 6 months separated into 1 day buckets
+- "Year1"  - The price history over the past year separated into 1 day buckets
 #### request
 _**does not** require "session_id" cookie to be set_  
 POST https://market.amplify.org.za/price_history  
