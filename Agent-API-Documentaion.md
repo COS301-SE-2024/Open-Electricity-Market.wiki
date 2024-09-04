@@ -234,7 +234,6 @@ Content-Type: application/json
     "message": "Here is the detail",
     "status": "ok"
 }
-}
 ```
 ### Get consumed vs produced
 #### request
