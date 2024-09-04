@@ -214,3 +214,26 @@ Content-Type: application/json
     "status": "ok"
 }
 ```
+### Set Session Id
+#### request
+POST https://agent.amplify.org.za/get_curve
+Content-Type: application/json  
+```json
+{
+    "email": "koos@example.com",
+    "node_id" : "a70c4a7a-9d0d-4851-bb24-07a149f6c92a"
+}
+```
+#### response
+```json
+{
+   {
+    "data": {
+        "consumption": "{\"Acctive\":{\"grid_detail\":{\"circuit\":0,\"consumer\":29},\"consumption_curve\":{\"curves\":[{\"appliance_type\":\"WashingMachine\",\"on_periods\":[{\"start\":15.0,\"end\":800.0}]},{\"appliance_type\":\"Printer\",\"on_periods\":[{\"start\":15.0,\"end\":800.0}]}]}}}",
+        "production": "{\"Acctive\":{\"grid_detail\":{\"circuit\":0,\"consumer\":29},\"consumption_curve\":{\"curves\":[{\"appliance_type\":\"WashingMachine\",\"on_periods\":[{\"start\":15.0,\"end\":800.0}]},{\"appliance_type\":\"Printer\",\"on_periods\":[{\"start\":15.0,\"end\":800.0}]}]}}}"
+    },
+    "message": "Here is the detail" ,
+    "status": "ok"
+}
+}
+```
