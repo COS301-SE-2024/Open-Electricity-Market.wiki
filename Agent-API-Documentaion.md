@@ -227,13 +227,13 @@ Content-Type: application/json
 #### response
 ```json
 {
-   {
     "data": {
-        "consumption": "{\"Acctive\":{\"grid_detail\":{\"circuit\":0,\"consumer\":29},\"consumption_curve\":{\"curves\":[{\"appliance_type\":\"WashingMachine\",\"on_periods\":[{\"start\":15.0,\"end\":800.0}]},{\"appliance_type\":\"Printer\",\"on_periods\":[{\"start\":15.0,\"end\":800.0}]}]}}}",
-        "production": "{\"Acctive\":{\"grid_detail\":{\"circuit\":0,\"consumer\":29},\"consumption_curve\":{\"curves\":[{\"appliance_type\":\"WashingMachine\",\"on_periods\":[{\"start\":15.0,\"end\":800.0}]},{\"appliance_type\":\"Printer\",\"on_periods\":[{\"start\":15.0,\"end\":800.0}]}]}}}"
+        "consumption": "{\"Acctive\":{\"grid_detail\":{\"circuit\":0,\"consumer\":17},\"consumption_curve\":{\"curves\":[{\"appliance_type\":\"WashingMachine\",\"on_periods\":[{\"start\":15.0,\"end\":800.0}]},{\"appliance_type\":\"Dishwasher\",\"on_periods\":[{\"start\":15.0,\"end\":800.0}]}]}}}",
+        "production": "{\"Acctive\":{\"grid_detail\":{\"circuit\":0,\"consumer\":17},\"consumption_curve\":{\"curves\":[{\"appliance_type\":\"WashingMachine\",\"on_periods\":[{\"start\":15.0,\"end\":800.0}]},{\"appliance_type\":\"Dishwasher\",\"on_periods\":[{\"start\":15.0,\"end\":800.0}]}]}}}"
     },
-    "message": "Here is the detail" ,
+    "message": "Here is the detail",
     "status": "ok"
+}
 }
 }
 ```
