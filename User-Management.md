@@ -20,7 +20,6 @@ Content-Type: application/json
   "message": "New user added"
 }
 ```
-& "session_id" cookie
 # Login
 ## request
 POST https://market.amplify.org.za/login  
@@ -41,10 +40,9 @@ Content-Type: application/json
   "message": "User logged in"
 }
 ```
-& "session_id" cookie
 # User details
 ## request
-_requires "session_id" cookie to be set_  
+_requires JWT token to access_  
 POST https://market.amplify.org.za/user_details  
 Content-Type: application/json  
 ```json
@@ -67,7 +65,7 @@ no body
 ```
 # Add funds
 ## request
-_requires "session_id" cookie to be set_  
+_requires JWT token to access_  
 POST https://market.amplify.org.za/add_funds  
 Content-Type: application/json  
 ```json
