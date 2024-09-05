@@ -21,7 +21,7 @@ no body
 ```
 # Price history
 ## Description
-The values of time_frame can be one of:
+The value of time_frame can be one of:
 - "Day1"   - The price history over the past day separated into 5 minute intervals
 - "Week1"  - The price history over the past week separated into 1 hour intervals
 - "Month1" - The price history over the past month separated into 1 day intervals
