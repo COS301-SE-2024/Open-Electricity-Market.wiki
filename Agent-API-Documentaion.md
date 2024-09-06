@@ -324,105 +324,22 @@ Content-Type: application/json
             {
                 "appliance": "computer",
                 "data": 118.5688479513574
-            },
-            {
-                "appliance": "fan",
-                "data": 21.52016741666645
-            },
-            {
-                "appliance": "fan",
-                "data": 18.618541256481222
-            },
-            {
-                "appliance": "fan",
-                "data": 20.943078535184796
-            },
-            {
-                "appliance": "fan",
-                "data": 21.291667616666555
-            },
-            {
-                "appliance": "fan",
-                "data": 21.192095097839168
-            },
-            {
-                "appliance": "fan",
-                "data": 18.03601042901218
-            },
-            {
-                "appliance": "fan",
-                "data": 6.512502259876627
-            },
-            {
-                "appliance": "fan",
-                "data": 0.8380084608117061
-            },
-            {
-                "appliance": "fan",
-                "data": 1.2197903361110969
-            },
-            {
-                "appliance": "fan",
-                "data": 2.6816548555555464
-            },
-            {
-                "appliance": "fan",
-                "data": 2.469929145678967
-            },
-            {
-                "appliance": "fan",
-                "data": 6.384828869444555
-            },
-            {
-                "appliance": "fan",
-                "data": 7.473211166666824
-            },
-            {
-                "appliance": "fan",
-                "data": 13.022794320678951
-            },
-            {
-                "appliance": "fan",
-                "data": 15.286707426234688
-            },
-            {
-                "appliance": "fan",
-                "data": 16.11095715277765
-            },
-            {
-                "appliance": "fan",
-                "data": 13.7852264003528
-            },
-            {
-                "appliance": "fan",
-                "data": 12.118008631172858
-            },
-            {
-                "appliance": "fan",
-                "data": 11.902307920037666
-            },
-            {
-                "appliance": "fan",
-                "data": 10.889136809722183
-            },
-            {
-                "appliance": "fan",
-                "data": 23.938183733333354
-            },
-            {
-                "appliance": "fan",
-                "data": 36.58422466080243
-            },
-            {
-                "appliance": "fan",
-                "data": 34.51650509660482
-            },
-            {
-                "appliance": "fan",
-                "data": 29.307686911111276
             }
         ],
-        "production": "{\"Acctive\":{\"grid_detail\":{\"circuit\":0,\"generator\":12},\"production_curve\":{\"curves\":[{\"generator_type\":{\"NuclearReactor\":\"AGR\"},\"on_periods\":[{\"start\":15.0,\"end\":800.0}]}]}}}"
+        "production": [
+            [
+                {
+                    "DieselGenerator": "Home"
+                },
+                5000.0,
+                [
+                    {
+                        "end": 800.0,
+                        "start": 15.0
+                    }
+                ]
+            ]
+        ]
     },
     "message": "Here is the detail",
     "status": "ok"
