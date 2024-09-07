@@ -29,6 +29,7 @@ cd Open-Electricity-Market/backend
    2. /agent/.env
    ```env
    PASSWORD=<password for agents>
+   DATABASE_URL=postgres://open_em:<password for open_em>@db/open_em
    ```
    3. /market-platform/.env
    ```env
@@ -37,17 +38,21 @@ cd Open-Electricity-Market/backend
    FRONTEND_URL=https://site.localhost
    JWT_SECRET=<secret for JWT encryption>
    ```
+   4. /simulation/.env
+   ```env
+   DATABASE_URL=postgres://open_em:<password for open_em>@db/open_em
+   ```
 4. Return to the root directory of the project
 ```bash
 cd ..
 ```
 5. Replace the contents of Frontend/src/lib/config.js with the following
-```js
-// config.js
-export const API_URL_GRID = "https://grid.site.localhost";
-export const API_URL_MARKET = "https://market.site.localhost";
-export const COOKIE_DOMAIN = "site.localhost";
-```
+  ```js
+  // config.js
+  export const API_URL_GRID = "https://grid.site.localhost";
+  export const API_URL_MARKET = "https://market.site.localhost";
+  export const COOKIE_DOMAIN = "site.localhost";
+  ```
   - An example command for editing config.js follows
   ```bash
   nano Frontend/srs/lib/config.js
