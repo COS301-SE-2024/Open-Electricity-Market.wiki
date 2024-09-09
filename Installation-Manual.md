@@ -30,6 +30,7 @@ cd Open-Electricity-Market/backend
    ```env
    PASSWORD=<password for agents>
    DATABASE_URL=postgres://open_em:<password for open_em>@db/open_em
+   JWT_SECRET=<secret for JWT encryption>
    ```
    3. /market-platform/.env
    ```env
@@ -41,6 +42,7 @@ cd Open-Electricity-Market/backend
    4. /simulation/.env
    ```env
    DATABASE_URL=postgres://open_em:<password for open_em>@db/open_em
+   JWT_SECRET=<secret for JWT encryption>
    ```
 4. Return to the root directory of the project
 ```bash
