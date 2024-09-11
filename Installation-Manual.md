@@ -20,7 +20,7 @@ git clone https://github.com/COS301-SE-2024/Open-Electricity-Market.git
 ```bash
 cd Open-Electricity-Market/backend
 ```
-3. Add required environment files (Paths specified form backend folder)
+3. Add required environment files (Paths specified from backend folder)
    1. /db.env
    ```env
    POSTGRES_PASSWORD=<password for postgres>
