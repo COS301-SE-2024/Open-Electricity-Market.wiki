@@ -50,14 +50,14 @@ cd Open-Electricity-Market/backend
 ```bash
 cd ..
 ```
-5. Replace the contents of Frontend/src/lib/config.js with the following
+5. Replace the contents of Frontend/src/lib/config.js with the following:
   ```js
   // config.js
   export const API_URL_GRID = "https://grid.site.localhost";
   export const API_URL_MARKET = "https://market.site.localhost";
   export const COOKIE_DOMAIN = "site.localhost";
   ```
-  - An example command for editing config.js follows
+  - Here's an example command for editing config.js:
   ```bash
   nano Frontend/srs/lib/config.js
   ```
@@ -75,7 +75,7 @@ docker compose up
 ```bash
 docker cp amplify-caddy-1:/data/caddy/pki/authorities/local/root.crt /usr/local/share/ca-certificates/root.crt && sudo update-ca-certificates
 ```
-- On Windows Installations, the following command must be entered in a Command Prompt that is being run as an Administrator
+- On Windows Installations, the following command must be entered in a Command Prompt window that is being run as an Administrator
 ```bash
 docker cp amplify-caddy-1:/data/caddy/pki/authorities/local/root.crt %TEMP%/root.crt && certutil -addstore -f "ROOT" %TEMP%/root.crt
 ```
