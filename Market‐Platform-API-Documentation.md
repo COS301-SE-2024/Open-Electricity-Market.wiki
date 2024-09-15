@@ -1,4 +1,4 @@
-- [User Management](https://github.com/COS301-SE-2024/Open-Electricity-Market/wiki/User-Management)
-- [Node Management](https://github.com/COS301-SE-2024/Open-Electricity-Market/wiki/Node-Management)
-- [Market Interaction](https://github.com/COS301-SE-2024/Open-Electricity-Market/wiki/Market-Interaction)
-- [Market Analytics](https://github.com/COS301-SE-2024/Open-Electricity-Market/wiki/Market-Analytics)
+- ### [User Management](https://github.com/COS301-SE-2024/Open-Electricity-Market/wiki/User-Management)
+- ### [Node Management](https://github.com/COS301-SE-2024/Open-Electricity-Market/wiki/Node-Management)
+- ### [Market Interaction](https://github.com/COS301-SE-2024/Open-Electricity-Market/wiki/Market-Interaction)
+- ### [Market Analytics](https://github.com/COS301-SE-2024/Open-Electricity-Market/wiki/Market-Analytics)
