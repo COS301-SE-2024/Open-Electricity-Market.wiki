@@ -118,15 +118,14 @@ Content-Type: application/json
 ```json
 {
   "node_id": "<Node's unique ID>",
-  "min_price": 90.0,
-  "max_price": 100.0,
+  "price": 100.0,
   "units": 10.0
 }
 ```
 ## response
 ```json
 {
-  "message": "Buy order created successfully.",
+  "message": "Buy order created successfully",
   "status": "ok"
 }
 ```
@@ -138,8 +137,7 @@ Content-Type: application/json
 ```json
 {
   "node_id": "<Node's unique ID>",
-  "min_price": 90.0,
-  "max_price": 100.0,
+  "price": 90.0,
   "units": 10.0
 }
 ```
