@@ -40,6 +40,26 @@ Content-Type: application/json
   "message": "User logged in"
 }
 ```
+# Token refresh
+## request
+_requires JWT token to access_  
+POST https://market.amplify.org.za/token_refresh
+Content-Type: application/json  
+```json
+{}
+```
+or  
+no body
+## response
+```json
+{
+  "data": {
+    "token": "<your new JWT>"
+  },
+  "message": "Token refreshed",
+  "status": "ok"
+}
+```
 # User details
 ## request
 _requires JWT token to access_  
