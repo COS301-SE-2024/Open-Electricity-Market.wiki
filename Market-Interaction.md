@@ -166,7 +166,6 @@ no body
       "filled_units": 0.0,
       "order_id": 0,
       "max_price": 100.0,
-      "min_price": 90.0,
       "last_transacted_price": 90.0
       "sought_units": 10.0,
     }
@@ -294,7 +293,6 @@ Content-Type: application/json
     {
       "claimed_units": 0.0,
       "last_transacted_price": 0.0,
-      "max_price": 159.10397580199603,
       "min_price": 139.10397580199603,
       "offered_units": 0.8414709848078965,
       "order_id": 172
