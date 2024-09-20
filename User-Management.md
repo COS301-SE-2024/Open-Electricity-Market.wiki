@@ -43,7 +43,7 @@ Content-Type: application/json
 # Token refresh
 ## request
 _requires JWT token to access_  
-POST https://market.amplify.org.za/token_refresh
+POST https://market.amplify.org.za/token_refresh  
 Content-Type: application/json  
 ```json
 {}
