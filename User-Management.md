@@ -102,7 +102,7 @@ Content-Type: application/json
 ```
 # Withdraw funds
 ## request
-_requires "session_id" cookie to be set_  
+_requires JWT token to access_  
 POST https://market.amplify.org.za/remove_funds  
 Content-Type: application/json  
 ```json
@@ -119,7 +119,7 @@ Content-Type: application/json
 ```
 # Remove account
 ## request
-_requires "session_id" cookie to be set_  
+_requires JWT token to access_  
 POST https://market.amplify.org.za/remove_account  
 Content-Type: application/json  
 ```json
