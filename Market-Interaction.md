@@ -308,3 +308,37 @@ Content-Type: application/json
   "status": "ok"
 }
 ```
+# Cancel buy order
+## request
+_requires JWT token for access_  
+POST https://market.amplify.org.za/cancel_buy_order  
+Content-Type: application/json
+```json
+{
+  "order_id": "<buy order to be cancelled>"
+}
+```
+## response
+```json
+{
+  "status": "ok", 
+  "message": "Order successfully cancelled"
+}
+```
+# Cancel sell order
+## request
+_requires JWT token for access_  
+POST https://market.amplify.org.za/cancel_sell_order  
+Content-Type: application/json
+```json
+{
+  "order_id": "<sell order to be cancelled>"
+}
+```
+## response
+```json
+{
+  "status": "ok", 
+  "message": "Order successfully cancelled"
+}
+```
