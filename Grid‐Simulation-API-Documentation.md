@@ -26,7 +26,8 @@ Content-Type: application/json
     "total_generation": 0.0,
     "consumer_count": 0.0,
     "producer_count": 0.0,
-    "user_count": 0.0
+    "user_count": 0.0,
+    "transmission_line_voltage": 0.0
 }
 ```
 ### Get Grid Informataion
