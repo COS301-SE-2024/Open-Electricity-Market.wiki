@@ -48,7 +48,7 @@ cd Open-Electricity-Market/backend
    JWT_SECRET=<secret for JWT encryption>
    GRID_PASS=<shared secret between agent and simulation>
    ```
-   4. /ml-api/app/models/price/.env
+   5. /ml-api/app/models/price/.env
    ```env
    DB_DATABASE="open_em"
    DB_USER="open_em"
