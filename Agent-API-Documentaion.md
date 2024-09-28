@@ -40,6 +40,7 @@ Content-Type: application/json
 ### Add agent
 #### request
 _requires JWT token for access_
+
 POST https://agent.amplify.org.za/add_agent
 Content-Type: application/json  
 ```json
@@ -60,7 +61,8 @@ Content-Type: application/json
 ### Add Appliances
 #### request
 _requires JWT token for access_
-POST https://agent.amplify.org.za/add_appliance
+
+POST https://agent.amplify.org.za/add_appliances
 Content-Type: application/json  
 ```json
 {
@@ -169,6 +171,8 @@ Content-Type: application/json
 ```
 ### Add generators
 #### request
+_requires JWT token for access_
+
 POST https://agent.amplify.org.za/add_generators
 Content-Type: application/json  
 ```json
