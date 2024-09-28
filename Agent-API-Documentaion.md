@@ -44,7 +44,7 @@ Content-Type: application/json
 ```json
 {
     "email" : "koos@example.com",
-    "password" : "some_pass@123"
+    "password" : "some_pass@123",
     "token" : ""
 }
 ```
