@@ -39,6 +39,7 @@ Content-Type: application/json
 ```
 ### Add agent
 #### request
+_requires JWT token for access_
 POST https://agent.amplify.org.za/add_agent
 Content-Type: application/json  
 ```json
