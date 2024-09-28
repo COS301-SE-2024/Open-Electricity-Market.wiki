@@ -222,6 +222,8 @@ Content-Type: application/json
 ```
 ### Get curves
 #### request
+_requires JWT token for access_
+
 POST https://agent.amplify.org.za/get_curve
 Content-Type: application/json  
 ```json
@@ -353,6 +355,8 @@ Content-Type: application/json
 ```
 ### Get consumed vs produced
 #### request
+_requires JWT token for access_
+
 POST https://agent.amplify.org.za/get_consumed_produced
 Content-Type: application/json  
 ```json
