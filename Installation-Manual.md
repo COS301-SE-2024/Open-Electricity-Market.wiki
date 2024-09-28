@@ -39,7 +39,7 @@ cd Open-Electricity-Market/backend
    DATABASE_URL=postgres://open_em:<password for open_em>@db/open_em
    GRID_URL=http://simulation:8000
    AGENT_URL=http://agent:8002
-   FRONTEND_URL=http://site.localhost
+   FRONTEND_URL=https://site.localhost
    JWT_SECRET=<secret for JWT encryption>
    ```
    4. /simulation/.env
@@ -55,7 +55,7 @@ cd Open-Electricity-Market/backend
    DB_PASSWORD="<password for open_em>"
    DB_HOST="<IP address or URL of database>"
    DB_PORT="5432"
-   FRONTEND_URL=http://site.localhost
+   FRONTEND_URL=https://site.localhost
    ```
 4. Return to the root directory of the project
 ```bash
