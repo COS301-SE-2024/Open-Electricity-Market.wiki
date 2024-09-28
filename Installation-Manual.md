@@ -55,6 +55,7 @@ cd Open-Electricity-Market/backend
    DB_PASSWORD="<password for open_em>"
    DB_HOST="<IP address or URL of database>"
    DB_PORT="5432"
+   FRONTEND_URL=http://site.localhost
    ```
 4. Return to the root directory of the project
 ```bash
