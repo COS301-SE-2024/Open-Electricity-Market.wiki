@@ -30,7 +30,7 @@ cd Open-Electricity-Market/backend
    ```env
    PASSWORD=<password for agents>
    DATABASE_URL=postgres://open_em:<password for open_em>@db/open_em
-   FRONTEND_URL=http://site.localhost:5173
+   FRONTEND_URL=https://site.localhost
    JWT_SECRET=<secret for JWT encryption>
    GRID_PASS=<shared secret between agent and simulation>
    ```
