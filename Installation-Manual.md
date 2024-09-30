@@ -53,7 +53,7 @@ cd Open-Electricity-Market/backend
    DB_DATABASE="open_em"
    DB_USER="open_em"
    DB_PASSWORD="<password for open_em>"
-   DB_HOST="<IP address or URL of database>"
+   DB_HOST="db"
    DB_PORT="5432"
    FRONTEND_URL=https://site.localhost
    ```
