@@ -97,6 +97,8 @@ docker cp amplify-caddy-1:/data/caddy/pki/authorities/local/root.crt %TEMP%/root
 127.0.0.1 site.localhost
 127.0.0.1 market.site.localhost
 127.0.0.1 grid.site.localhost
+127.0.0.1 agent.site.localhost
+127.0.0.1 ml.site.localhost
 ```
 - On Windows it is recommended to use the PowerToys Hosts File Editor, more information can be found [here](https://learn.microsoft.com/en-us/windows/powertoys/#hosts-file-editor)  
 
