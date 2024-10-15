@@ -85,11 +85,11 @@ Content-Type: application/json
 ```json
 {
     "data": {},
-    "message": "Succesfully added Appliances",
+    "message": "Successfully added Appliances",
     "status": "ok"
 }
 ```
-### Get Availible Generators
+### Get Available Generators
 #### request
 POST https://agent.amplify.org.za/availible_generators
 Content-Type: application/json  
@@ -216,7 +216,7 @@ Content-Type: application/json
 ```json
 {
     "data": {},
-    "message": "Succesfully set session id",
+    "message": "Successfully set session id",
     "status": "ok"
 }
 ```
